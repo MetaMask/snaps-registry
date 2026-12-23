@@ -5874,6 +5874,32 @@
           }
         }
       }
+    },
+    "npm:@paymos/snap": {
+      "id": "npm:@paymos/snap",
+      "metadata": {
+        "name": "Paymos Transaction Insights",
+        "author": {
+          "name": "Paymos Labs",
+          "website": "https://paymos.io/"
+        },
+        "website": "https://paymos.io/docs/supported-currencies",
+        "summary": "Offline, read-only transaction insights for Paymos settlement assets across 8 EVM networks.",
+        "description": "Paymos Transaction Insights decodes ERC-20 transfers, approvals, and native value sends for Paymos settlement assets (USDT, USDC, USD1, DAI, and gold-backed XAUT) across 8 EVM networks (Ethereum, Arbitrum, Optimism, Base, Polygon, BNB Smart Chain, Avalanche, and Plasma) before you confirm a transaction. It runs completely offline with zero network access, never accesses private keys or seed phrases, and never signs or broadcasts transactions.",
+        "category": "transaction insights",
+        "support": {
+          "contact": "https://github.com/Paymos-labs/metamask-snap-paymos/issues",
+          "knowledgeBase": "https://paymos.io/docs/supported-currencies"
+        },
+        "sourceCode": "https://github.com/Paymos-labs/metamask-snap-paymos",
+        "privacyPolicy": "https://paymos.io/privacy",
+        "termsOfUse": "https://paymos.io/terms"
+      },
+      "versions": {
+        "1.0.0": {
+          "checksum": "xvQhusxHXuSJGOLArm6jyLN0ArN1E9i8OVCsBIBwgXc="
+        }
+      }
     }
   },
   "blockedSnaps": [
