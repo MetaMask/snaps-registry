@@ -5807,6 +5807,35 @@
         }
       }
     },
+    "npm:@asi-names/snap": {
+      "id": "npm:@asi-names/snap",
+      "metadata": {
+        "name": "ASI Names",
+        "author": {
+          "name": "ASI Names",
+          "website": "https://asinames.xyz"
+        },
+        "website": "https://asinames.xyz",
+        "summary": "Send to .asi names on Ethereum and other EVM networks.",
+        "description": "ASI Names lets you type a name such as myagent.asi in the send field and fills in the address its owner set for the network you are on. When an address has a primary .asi name that points back to it, MetaMask can show that name too. .asi names live in their own registry on Ethereum mainnet, a fork of the ENS v1 contracts, so the ENS registry has no record of them. The Snap makes read-only calls to the .asi UniversalResolver contract through public Ethereum RPC endpoints (PublicNode, dRPC and Cloudflare). It uses no ASI Names server. It does not access accounts or keys, store data, sign transactions or submit transactions.",
+        "category": "name resolution",
+        "support": {
+          "contact": "mailto:contact@asinames.xyz",
+          "knowledgeBase": "https://github.com/RWA-ID/asi-names/tree/main/snap#readme"
+        },
+        "sourceCode": "https://github.com/RWA-ID/asi-names/tree/main/snap",
+        "screenshots": [
+          "./images/@asi-names/snap/1.png",
+          "./images/@asi-names/snap/2.png",
+          "./images/@asi-names/snap/3.png"
+        ]
+      },
+      "versions": {
+        "0.1.0": {
+          "checksum": "utXI6A2t9atPPoJQLj4uam0DzvNGd4rbH7BZc6LnvhY="
+        }
+      }
+    },
     "npm:rensa-name-resolver": {
       "id": "npm:rensa-name-resolver",
       "metadata": {
